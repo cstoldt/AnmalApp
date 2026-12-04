@@ -1,0 +1,15 @@
+{
+  "name": "textweave",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Animate text highlights from any website. Tauri v2 app, packaged as AppImage.",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:appimage": "tauri build --bundles appimage"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
