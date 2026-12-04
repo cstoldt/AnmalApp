@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TextWeave</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="logo">🖍️</div>
+    <h1>TextWeave</h1>
+    <p class="tagline">Paste a link, select text in the built-in browser, and animate the highlight — like a textmarker or a cursor marking the important part.</p>
+
+    <form id="open-form">
+      <input id="url" type="text" placeholder="https://example.com/article" autocomplete="off" spellcheck="false" />
+      <button type="submit" class="primary">Open in browser</button>
+    </form>
+    <p id="error" class="error" hidden></p>
+
+    <section class="styles">
+      <h2>Animation styles</h2>
+      <ul>
+        <li><strong>Textmarker</strong> — a highlighter sweeps across the text</li>
+        <li><strong>Cursor marking</strong> — a cursor moves along and marks the text</li>
+        <li><strong>Underline draw</strong> — an underline strokes itself beneath the text</li>
+        <li><strong>Box outline</strong> — a rectangle draws itself around the text</li>
+        <li><strong>Fade in</strong> — the highlight fades in</li>
+      </ul>
+      <p class="hint">After opening a page: select any text with the mouse, choose a style in the floating toolbar, press <kbd>Play</kbd>. <kbd>Esc</kbd> clears.</p>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
